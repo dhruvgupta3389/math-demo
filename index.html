@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fraction Line</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <h1>Fraction Line</h1>
+  <p>Slide to where this fraction lives between 0 and 1.</p>
+  <div class="fraction" id="question" aria-live="polite"></div>
+  <div class="line" id="line"></div>
+  <!-- native range input: touch and keyboard support for free -->
+  <input type="range" id="guess" min="0" max="1" step="0.005" aria-label="Your position on the number line, from 0 to 1">
+  <p id="message" role="status"></p>
+  <button id="action"></button>
+  <p id="score"></p>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>
